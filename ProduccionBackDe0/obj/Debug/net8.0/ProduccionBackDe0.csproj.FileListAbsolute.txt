@@ -1,0 +1,16 @@
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\bin\Debug\net8.0\ProduccionBackDe0.deps.json
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\bin\Debug\net8.0\ProduccionBackDe0.runtimeconfig.json
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\bin\Debug\net8.0\ProduccionBackDe0.dll
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\bin\Debug\net8.0\ProduccionBackDe0.pdb
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ProduccionBackDe0.csproj.AssemblyReference.cache
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ProduccionBackDe0.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ProduccionBackDe0.AssemblyInfoInputs.cache
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ProduccionBackDe0.AssemblyInfo.cs
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ProduccionBackDe0.csproj.CoreCompileInputs.cache
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ProduccionBackDe0.dll
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\refint\ProduccionBackDe0.dll
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ProduccionBackDe0.pdb
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ProduccionBackDe0.genruntimeconfig.cache
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ref\ProduccionBackDe0.dll
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ProduccionBackDe0.Properties.Resources.resources
+C:\Users\jerog\Desktop\ProyectoDeCero\ProduccionBackDe0\obj\Debug\net8.0\ProduccionBackDe0.csproj.GenerateResource.cache
